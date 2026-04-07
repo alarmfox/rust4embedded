@@ -52,8 +52,12 @@ fn main() {
     let a = "i am a &str";
     let mut n = 10;
 
+    println!("{} {}", a, n);
+    dbg!(n);
+
     /* Cannot immutable by default*/
     n += 1;
+    println!("{} {}", a, n);
 
     /* We can have a single mutable reference to an object*/
     let mut k = 10;
@@ -66,6 +70,7 @@ fn main() {
     /* Take a reference of &p and try to modify "p" */
     let p1 = &p;
     let mut p2 = p.clone();
+
     p2.age += 1;
 
     dbg!(p2);
