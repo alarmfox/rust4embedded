@@ -7,7 +7,7 @@
  *
  * Generate 8 'A':  python -c 'print("A" * 8)'
  *
- * Add !
+ * Use "AAAAAAAA!" as input
  * */
 int main() {
     /* Memory layout: 'is_admin' is often placed right next to 'password' on the stack */
