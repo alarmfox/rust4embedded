@@ -6,12 +6,10 @@ use hello_arm_hal as _; // global logger + panicking-behavior + memory layout
 use core::cell::RefCell;
 
 use cortex_m::{asm, peripheral::NVIC};
-use cortex_m_rt::entry;
 
 use critical_section::Mutex;
 use stm32f3xx_hal::{
     gpio::{self, Edge, Input, Output, PushPull},
-    hal::timer,
     interrupt, pac,
     prelude::*,
     timer::{Event, Timer},
@@ -34,7 +32,7 @@ type BlinkTimer = Timer<pac::TIM2>;
 static TIMER: Mutex<RefCell<Option<BlinkTimer>>> = Mutex::new(RefCell::new(None));
 
 // When the user button is pressed. The north LED will toggle.
-#[entry]
+#[cortex_m_rt::entry]
 fn main() -> ! {
     // Getting access to registers we will need for configuration.
     let device_peripherals = pac::Peripherals::take().unwrap();

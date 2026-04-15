@@ -42,11 +42,6 @@ name = "panic"
 path = "src/bin/panic.rs"
 test = false
 
-[[bin]]
-name = "interrupt"
-path = "src/bin/interrupt.rs"
-test = false
-
 [lib]
 harness = false
 

@@ -1,8 +1,6 @@
 #![no_main]
 #![no_std]
 
-mod interrupt;
-
 use hello_arm_hal as _; // global logger + panicking-behavior + memory layout
 
 #[cortex_m_rt::entry]
