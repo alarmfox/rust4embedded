@@ -8,5 +8,5 @@ Goals:
 The repository is structured as follows:
 - **security-examples**: contains examples of insecure C and Rust fix
 - **password-manager**: a CLI app to understand Rust syntax and project structure
-- **hello-\* **: example embedded application: from bare-metal C-like to full framework
+- **hello-\***: example embedded application: from bare-metal C-like to full framework
 
